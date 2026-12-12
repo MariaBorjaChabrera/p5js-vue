@@ -25,7 +25,12 @@ import { links } from '../router';
             <div class="flex-1 flex flex-col min-h-0 border border-gray-200 bg-white pt-5 pb-4 overflow-y-auto px-1">
                 <ul class="space-y-2 pb-2 pl-4">
                     <li v-for="link in links" :key="link.to">
-                        <RouterLink :to="`/${link.to}`">{{ link.name }}</RouterLink>
+                        <RouterLink 
+                        :to="`/${link.to}`"
+                        active-class="Dasboard.vuefont-semibold text-blue-600"
+                        >
+                        {{ link.name }}
+                        </RouterLink>
                     </li>
                 </ul>
             </div>
